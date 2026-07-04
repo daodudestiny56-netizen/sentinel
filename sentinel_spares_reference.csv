@@ -1,0 +1,7 @@
+asset_id,asset_type,part_name,lead_time_days,in_stock
+RM-01,Raw mill bearing,Main Trunnion Bearing Insert,45,N
+KD-01,Kiln drive,Pinion Gear Assembly,120,N
+CM-01,Coal mill,Grinding Roller,30,Y
+CR-01,Crusher,Crusher Hammer/Liner Set,60,N
+CEM-01,Cement Mill,Mill Trunnion Sensor,10,Y
+PK-01,Packing Equipment,Bag Weight Load Cell,14,Y

@@ -1,0 +1,547 @@
+date,asset_id,risk_score,tier,driving_factor,max_feature,max_dev
+2026-04-05,CEM-01,33,Normal,"Feed Rate Variability 11% above baseline — consistent with scheduled grade transition, monitoring",Feed Rate Variability,0.11574288783634665
+2026-04-06,CEM-01,0,Normal,None,Motor Current,-4.339258410916483e-05
+2026-04-07,CEM-01,0,Normal,None,Motor Current,-0.006569374427231396
+2026-04-08,CEM-01,0,Normal,None,Temperature,0.0005608801599856098
+2026-04-09,CEM-01,7,Normal,None,Feed Rate Variability,0.026402486924235784
+2026-04-10,CEM-01,26,Normal,None,Feed Rate Variability,0.08733690160882063
+2026-04-11,CEM-01,3,Normal,None,Temperature,0.010071059973891279
+2026-04-12,CEM-01,9,Normal,None,Temperature,0.0314527171469435
+2026-04-13,CEM-01,1,Normal,None,Motor Current,0.0038190395643586173
+2026-04-14,CEM-01,7,Normal,None,Feed Rate Variability,0.023351199983920292
+2026-04-15,CEM-01,1,Normal,None,Motor Current,0.005674641966465356
+2026-04-16,CEM-01,24,Normal,None,Vibration,0.08268136974598274
+2026-04-17,CEM-01,15,Normal,None,Vibration,0.05012299853499145
+2026-04-18,CEM-01,6,Normal,None,Motor Current,0.021576903500119524
+2026-04-19,CEM-01,3,Normal,None,Motor Current,0.012560942897203236
+2026-04-20,CEM-01,3,Normal,None,Motor Current,0.013053720529439053
+2026-04-21,CEM-01,11,Normal,None,Feed Rate Variability,0.03719627388728651
+2026-04-22,CEM-01,7,Normal,None,Vibration,0.024093603029345337
+2026-04-23,CEM-01,2,Normal,None,Motor Current,0.0068338874176413975
+2026-04-24,CEM-01,5,Normal,None,Temperature,0.018614211136677345
+2026-04-25,CEM-01,19,Normal,None,Vibration,0.06561960388493403
+2026-04-26,CEM-01,9,Normal,None,Vibration,0.03258531312147794
+2026-04-27,CEM-01,5,Normal,None,Temperature,0.01877071633156946
+2026-04-28,CEM-01,6,Normal,None,Vibration,0.022229490817129362
+2026-04-29,CEM-01,1,Normal,None,Vibration,0.006268375071457636
+2026-04-30,CEM-01,16,Normal,None,Vibration,0.053573286462334564
+2026-05-01,CEM-01,3,Normal,None,Vibration,0.010469785837113416
+2026-05-02,CEM-01,3,Normal,None,Feed Rate Variability,0.011241959974822802
+2026-05-03,CEM-01,7,Normal,None,Feed Rate Variability,0.02567921072573077
+2026-05-04,CEM-01,9,Normal,None,Feed Rate Variability,0.03140271676984089
+2026-05-05,CEM-01,12,Normal,None,Vibration,0.04119336302343441
+2026-05-06,CEM-01,1,Normal,None,Motor Current,0.00506540184850525
+2026-05-07,CEM-01,14,Normal,None,Feed Rate Variability,0.0482731955936222
+2026-05-08,CEM-01,4,Normal,None,Motor Current,0.01579813114403019
+2026-05-09,CEM-01,3,Normal,None,Feed Rate Variability,0.012516324117236991
+2026-05-10,CEM-01,8,Normal,None,Vibration,0.026828781007519224
+2026-05-11,CEM-01,0,Normal,None,Temperature,-0.0006694086894473641
+2026-05-12,CEM-01,6,Normal,None,Temperature,0.02134442408982255
+2026-05-13,CEM-01,12,Normal,None,Feed Rate Variability,0.041955986270601174
+2026-05-14,CEM-01,2,Normal,None,Vibration,0.008284273258528997
+2026-05-15,CEM-01,2,Normal,None,Motor Current,0.007687572551363541
+2026-05-16,CEM-01,6,Normal,None,Vibration,0.023169358209262834
+2026-05-17,CEM-01,12,Normal,None,Feed Rate Variability,0.041216213529720234
+2026-05-18,CEM-01,0,Normal,None,Motor Current,-0.011144198014531304
+2026-05-19,CEM-01,10,Normal,None,Vibration,0.03609462815058849
+2026-05-20,CEM-01,4,Normal,None,Motor Current,0.015758841258253203
+2026-05-21,CEM-01,33,Normal,"Vibration 11% above baseline — consistent with scheduled grade transition, monitoring",Vibration,0.11500187785748135
+2026-05-22,CEM-01,3,Normal,None,Vibration,0.010036073641772418
+2026-05-23,CEM-01,0,Normal,None,Motor Current,-0.001831438664328602
+2026-05-24,CEM-01,8,Normal,None,Feed Rate Variability,0.02784200503347378
+2026-05-25,CEM-01,3,Normal,None,Motor Current,0.010579169455721502
+2026-05-26,CEM-01,2,Normal,None,Vibration,0.009082071972378933
+2026-05-27,CEM-01,15,Normal,None,Vibration,0.052472014968861405
+2026-05-28,CEM-01,0,Normal,None,Motor Current,-0.0021009516998660616
+2026-05-29,CEM-01,0,Normal,None,Feed Rate Variability,0.002554835199357397
+2026-05-30,CEM-01,16,Normal,None,Vibration,0.0535363443405586
+2026-05-31,CEM-01,0,Normal,None,Motor Current,-0.00047226483720545385
+2026-06-01,CEM-01,0,Normal,None,Motor Current,0.0023111551722741507
+2026-06-02,CEM-01,6,Normal,None,Temperature,0.022752644768382478
+2026-06-03,CEM-01,2,Normal,None,Motor Current,0.008431080706079614
+2026-06-04,CEM-01,5,Normal,None,Vibration,0.017086460171548874
+2026-06-05,CEM-01,0,Normal,None,Motor Current,-0.005643975469565242
+2026-06-06,CEM-01,3,Normal,None,Motor Current,0.011152040392537402
+2026-06-07,CEM-01,15,Normal,None,Feed Rate Variability,0.05156692986331294
+2026-06-08,CEM-01,0,Normal,None,Temperature,0.0018861019668198194
+2026-06-09,CEM-01,6,Normal,None,Feed Rate Variability,0.022136069793400392
+2026-06-10,CEM-01,8,Normal,None,Temperature,0.027287672472211904
+2026-06-11,CEM-01,20,Normal,None,Feed Rate Variability,0.0696772798477143
+2026-06-12,CEM-01,1,Normal,None,Temperature,0.006573373730864252
+2026-06-13,CEM-01,2,Normal,None,Motor Current,0.009528944722159979
+2026-06-14,CEM-01,17,Normal,None,Feed Rate Variability,0.05784128544326416
+2026-06-15,CEM-01,9,Normal,None,Vibration,0.03089250574998424
+2026-06-16,CEM-01,59,Watch,"Vibration 24% above baseline — consistent with scheduled grade transition, monitoring",Vibration,0.24715195619593336
+2026-06-17,CEM-01,71,Watch,"Vibration 34% above baseline — consistent with scheduled grade transition, monitoring",Vibration,0.343929800536228
+2026-06-18,CEM-01,42,Normal,"Vibration 16% above baseline — consistent with scheduled grade transition, monitoring",Vibration,0.16060723783459566
+2026-06-19,CEM-01,29,Normal,None,Feed Rate Variability,0.09695989902211243
+2026-06-20,CEM-01,6,Normal,None,Temperature,0.021865145338263933
+2026-06-21,CEM-01,16,Normal,None,Feed Rate Variability,0.053421034743172675
+2026-06-22,CEM-01,6,Normal,None,Temperature,0.022286303376884583
+2026-06-23,CEM-01,0,Normal,None,Vibration,-0.007292913384185074
+2026-06-24,CEM-01,14,Normal,None,Feed Rate Variability,0.04813144436865473
+2026-06-25,CEM-01,0,Normal,None,Motor Current,-3.57410155348365e-06
+2026-06-26,CEM-01,3,Normal,None,Motor Current,0.010183307998700212
+2026-06-27,CEM-01,3,Normal,None,Temperature,0.012590429895493763
+2026-06-28,CEM-01,4,Normal,None,Motor Current,0.016116580107039043
+2026-06-29,CEM-01,19,Normal,None,Vibration,0.06538197166985914
+2026-06-30,CEM-01,0,Normal,None,Motor Current,0.00022880809524679328
+2026-07-01,CEM-01,8,Normal,None,Vibration,0.02937690702722362
+2026-07-02,CEM-01,0,Normal,None,Motor Current,0.0008976661210692699
+2026-07-03,CEM-01,4,Normal,None,Motor Current,0.01630196392936734
+2026-07-04,CEM-01,5,Normal,None,Motor Current,0.01728546734081531
+2026-04-05,CM-01,50,Watch,Vibration 20% above 14-day baseline,Vibration,0.20405152076930344
+2026-04-06,CM-01,3,Normal,None,Motor Current,0.013223566454441091
+2026-04-07,CM-01,1,Normal,None,Temperature,0.006263296999187783
+2026-04-08,CM-01,6,Normal,None,Feed Rate Variability,0.020571908417642698
+2026-04-09,CM-01,21,Normal,None,Feed Rate Variability,0.07074340711601498
+2026-04-10,CM-01,0,Normal,None,Temperature,-0.0019401180089127924
+2026-04-11,CM-01,17,Normal,None,Feed Rate Variability,0.05709947756832804
+2026-04-12,CM-01,0,Normal,None,Temperature,-0.006229066873427878
+2026-04-13,CM-01,3,Normal,None,Temperature,0.010405010465343647
+2026-04-14,CM-01,0,Normal,None,Vibration,-0.0011130198711268827
+2026-04-15,CM-01,5,Normal,None,Vibration,0.01969522701718038
+2026-04-16,CM-01,5,Normal,None,Feed Rate Variability,0.018047550422362755
+2026-04-17,CM-01,23,Normal,None,Feed Rate Variability,0.07710633103639053
+2026-04-18,CM-01,4,Normal,None,Feed Rate Variability,0.0164412271063154
+2026-04-19,CM-01,4,Normal,None,Temperature,0.015115477401046613
+2026-04-20,CM-01,20,Normal,None,Feed Rate Variability,0.0690258184772087
+2026-04-21,CM-01,4,Normal,None,Motor Current,0.01364921990224487
+2026-04-22,CM-01,10,Normal,None,Feed Rate Variability,0.03408614252867225
+2026-04-23,CM-01,5,Normal,None,Feed Rate Variability,0.019946085293490068
+2026-04-24,CM-01,3,Normal,None,Motor Current,0.010259055980481838
+2026-04-25,CM-01,23,Normal,None,Feed Rate Variability,0.07795729297602394
+2026-04-26,CM-01,0,Normal,None,Vibration,-0.0038892637451060125
+2026-04-27,CM-01,4,Normal,None,Vibration,0.013935293492105854
+2026-04-28,CM-01,2,Normal,None,Motor Current,0.009767951484155145
+2026-04-29,CM-01,0,Normal,None,Motor Current,-0.00010387774034541023
+2026-04-30,CM-01,4,Normal,None,Temperature,0.013887927617056154
+2026-05-01,CM-01,2,Normal,None,Motor Current,0.007604679868875376
+2026-05-02,CM-01,17,Normal,None,Vibration,0.056765157902758226
+2026-05-03,CM-01,1,Normal,None,Motor Current,0.006457978792580303
+2026-05-04,CM-01,0,Normal,None,Motor Current,-8.245386074061374e-05
+2026-05-05,CM-01,0,Normal,None,Temperature,0.0023597400815393546
+2026-05-06,CM-01,7,Normal,None,Motor Current,0.026049848954993786
+2026-05-07,CM-01,4,Normal,None,Feed Rate Variability,0.015063909988602171
+2026-05-08,CM-01,17,Normal,None,Feed Rate Variability,0.05778186931749251
+2026-05-09,CM-01,3,Normal,None,Feed Rate Variability,0.010560230601757923
+2026-05-10,CM-01,0,Normal,None,Motor Current,-0.005294556439462389
+2026-05-11,CM-01,19,Normal,None,Feed Rate Variability,0.06542552116780183
+2026-05-12,CM-01,6,Normal,None,Motor Current,0.020969172910037345
+2026-05-13,CM-01,14,Normal,None,Feed Rate Variability,0.04816025713985587
+2026-05-14,CM-01,2,Normal,None,Motor Current,0.008433080391146546
+2026-05-15,CM-01,4,Normal,None,Feed Rate Variability,0.01551432363401508
+2026-05-16,CM-01,0,Normal,None,Temperature,0.001743764613762473
+2026-05-17,CM-01,15,Normal,None,Feed Rate Variability,0.05236515407417656
+2026-05-18,CM-01,7,Normal,None,Motor Current,0.02455798397065559
+2026-05-19,CM-01,3,Normal,None,Motor Current,0.012610481274685871
+2026-05-20,CM-01,18,Normal,None,Feed Rate Variability,0.06219808370250517
+2026-05-21,CM-01,4,Normal,None,Vibration,0.015752331272620896
+2026-05-22,CM-01,6,Normal,None,Motor Current,0.020671587985646993
+2026-05-23,CM-01,1,Normal,None,Motor Current,0.005062182583371617
+2026-05-24,CM-01,8,Normal,None,Feed Rate Variability,0.02821229776826641
+2026-05-25,CM-01,6,Normal,None,Feed Rate Variability,0.020885101941763795
+2026-05-26,CM-01,0,Normal,None,Motor Current,-0.0028853680881915224
+2026-05-27,CM-01,2,Normal,None,Motor Current,0.007554261651960715
+2026-05-28,CM-01,11,Normal,None,Vibration,0.03745848468592795
+2026-05-29,CM-01,10,Normal,None,Vibration,0.03381430960578351
+2026-05-30,CM-01,9,Normal,None,Feed Rate Variability,0.0326371086432595
+2026-05-31,CM-01,3,Normal,None,Motor Current,0.010961512015534905
+2026-06-01,CM-01,0,Normal,None,Vibration,-0.0039014995180125483
+2026-06-02,CM-01,3,Normal,None,Temperature,0.011663076559949038
+2026-06-03,CM-01,14,Normal,None,Feed Rate Variability,0.04831058696138267
+2026-06-04,CM-01,0,Normal,None,Motor Current,-0.0019115852865989808
+2026-06-05,CM-01,25,Normal,None,Vibration,0.08483703252190622
+2026-06-06,CM-01,15,Normal,None,Feed Rate Variability,0.05307078196915187
+2026-06-07,CM-01,5,Normal,None,Temperature,0.01735934004623514
+2026-06-08,CM-01,5,Normal,None,Motor Current,0.017541049715758643
+2026-06-09,CM-01,0,Normal,None,Motor Current,0.0018327210671708046
+2026-06-10,CM-01,17,Normal,None,Feed Rate Variability,0.05966374807171998
+2026-06-11,CM-01,8,Normal,None,Feed Rate Variability,0.028428910230821034
+2026-06-12,CM-01,0,Normal,None,Temperature,-0.0017082511823973696
+2026-06-13,CM-01,20,Normal,None,Feed Rate Variability,0.06684819571530393
+2026-06-14,CM-01,17,Normal,None,Feed Rate Variability,0.05928380020278301
+2026-06-15,CM-01,18,Normal,None,Feed Rate Variability,0.06296398102654219
+2026-06-16,CM-01,0,Normal,None,Temperature,-0.003611758813036453
+2026-06-17,CM-01,32,Normal,None,Feed Rate Variability,0.11478722946487942
+2026-06-18,CM-01,0,Normal,None,Temperature,0.0013862572879545527
+2026-06-19,CM-01,0,Normal,None,Temperature,-0.0003679667344712348
+2026-06-20,CM-01,10,Normal,None,Vibration,0.034687427721113266
+2026-06-21,CM-01,18,Normal,None,Vibration,0.061411998940137255
+2026-06-22,CM-01,4,Normal,None,Motor Current,0.015970409694966964
+2026-06-23,CM-01,6,Normal,None,Feed Rate Variability,0.020526689347895376
+2026-06-24,CM-01,12,Normal,None,Vibration,0.04310452440045241
+2026-06-25,CM-01,4,Normal,None,Vibration,0.016571603639426516
+2026-06-26,CM-01,25,Normal,None,Feed Rate Variability,0.08658194341041592
+2026-06-27,CM-01,4,Normal,None,Motor Current,0.015511775900558996
+2026-06-28,CM-01,5,Normal,None,Vibration,0.01995888889510446
+2026-06-29,CM-01,43,Normal,None,Vibration,0.16900590097386836
+2026-06-30,CM-01,74,Watch,Vibration 40% above 14-day baseline,Vibration,0.4068938664743534
+2026-07-01,CM-01,84,Act,Vibration 64% above 14-day baseline,Vibration,0.6490242416452721
+2026-07-02,CM-01,100,Act,Vibration 100% above 14-day baseline,Vibration,1.0041009883659546
+2026-07-03,CM-01,100,Act,Vibration 147% above 14-day baseline,Vibration,1.4745846616889895
+2026-07-04,CM-01,100,Act,Vibration 201% above 14-day baseline,Vibration,2.012131176062776
+2026-04-05,CR-01,27,Normal,None,Feed Rate Variability,0.09119580478703114
+2026-04-06,CR-01,3,Normal,None,Temperature,0.011741441452874429
+2026-04-07,CR-01,2,Normal,None,Vibration,0.00968490554519332
+2026-04-08,CR-01,6,Normal,None,Vibration,0.020563214780606975
+2026-04-09,CR-01,2,Normal,None,Feed Rate Variability,0.006728264462142706
+2026-04-10,CR-01,4,Normal,None,Motor Current,0.015905049971411015
+2026-04-11,CR-01,0,Normal,None,Temperature,-0.0019287046012416448
+2026-04-12,CR-01,3,Normal,None,Feed Rate Variability,0.012598406723546242
+2026-04-13,CR-01,11,Normal,None,Feed Rate Variability,0.0399509048555658
+2026-04-14,CR-01,2,Normal,None,Motor Current,0.007736853285939378
+2026-04-15,CR-01,5,Normal,None,Feed Rate Variability,0.017095768844540272
+2026-04-16,CR-01,3,Normal,None,Vibration,0.012749044090405733
+2026-04-17,CR-01,10,Normal,None,Feed Rate Variability,0.03547956935810173
+2026-04-18,CR-01,10,Normal,None,Motor Current,0.036393368754683346
+2026-04-19,CR-01,1,Normal,None,Feed Rate Variability,0.004707855788926454
+2026-04-20,CR-01,4,Normal,None,Vibration,0.01370482670453627
+2026-04-21,CR-01,2,Normal,None,Temperature,0.00687862890825703
+2026-04-22,CR-01,0,Normal,None,Motor Current,0.001330493176497137
+2026-04-23,CR-01,5,Normal,None,Feed Rate Variability,0.017921476982216366
+2026-04-24,CR-01,6,Normal,None,Motor Current,0.02196884897669029
+2026-04-25,CR-01,0,Normal,None,Motor Current,0.002539166352063713
+2026-04-26,CR-01,3,Normal,None,Vibration,0.012686125029206526
+2026-04-27,CR-01,7,Normal,None,Motor Current,0.02630364462727574
+2026-04-28,CR-01,11,Normal,None,Feed Rate Variability,0.03817488301496207
+2026-04-29,CR-01,5,Normal,None,Motor Current,0.019783939539879652
+2026-04-30,CR-01,9,Normal,None,Vibration,0.032704600451719065
+2026-05-01,CR-01,21,Normal,None,Feed Rate Variability,0.07285782656398795
+2026-05-02,CR-01,6,Normal,None,Motor Current,0.02190639766132582
+2026-05-03,CR-01,4,Normal,None,Feed Rate Variability,0.015093477126201394
+2026-05-04,CR-01,1,Normal,None,Motor Current,0.0034632276391629527
+2026-05-05,CR-01,6,Normal,None,Feed Rate Variability,0.023054446434548903
+2026-05-06,CR-01,0,Normal,None,Vibration,0.0022997077840232268
+2026-05-07,CR-01,2,Normal,None,Temperature,0.009987571401818045
+2026-05-08,CR-01,5,Normal,None,Feed Rate Variability,0.019098088633540244
+2026-05-09,CR-01,6,Normal,None,Temperature,0.020569798866481363
+2026-05-10,CR-01,9,Normal,None,Feed Rate Variability,0.031764082378735174
+2026-05-11,CR-01,12,Normal,None,Vibration,0.040597278475200456
+2026-05-12,CR-01,0,Normal,None,Vibration,-0.012751640434879386
+2026-05-13,CR-01,4,Normal,None,Vibration,0.016513196151462302
+2026-05-14,CR-01,14,Normal,None,Feed Rate Variability,0.046849688009695946
+2026-05-15,CR-01,5,Normal,None,Vibration,0.019661345768655827
+2026-05-16,CR-01,9,Normal,None,Feed Rate Variability,0.03225252609492613
+2026-05-17,CR-01,12,Normal,None,Vibration,0.04006119832814699
+2026-05-18,CR-01,7,Normal,None,Feed Rate Variability,0.023712924337292454
+2026-05-19,CR-01,10,Normal,None,Motor Current,0.033671164983338144
+2026-05-20,CR-01,1,Normal,None,Motor Current,0.004530713481682527
+2026-05-21,CR-01,12,Normal,None,Feed Rate Variability,0.04235435459217597
+2026-05-22,CR-01,0,Normal,None,Temperature,-0.00048257710509572643
+2026-05-23,CR-01,6,Normal,None,Vibration,0.022830806853006577
+2026-05-24,CR-01,3,Normal,None,Motor Current,0.012411530838522698
+2026-05-25,CR-01,23,Normal,None,Feed Rate Variability,0.07755513571141028
+2026-05-26,CR-01,0,Normal,None,Temperature,-0.008234171741764362
+2026-05-27,CR-01,3,Normal,None,Motor Current,0.011670356231960326
+2026-05-28,CR-01,0,Normal,None,Motor Current,0.00283691553190144
+2026-05-29,CR-01,4,Normal,None,Motor Current,0.015650899998402457
+2026-05-30,CR-01,6,Normal,None,Feed Rate Variability,0.02232346488758329
+2026-05-31,CR-01,8,Normal,None,Motor Current,0.026729254539916283
+2026-06-01,CR-01,4,Normal,None,Motor Current,0.015657021761626484
+2026-06-02,CR-01,16,Normal,None,Vibration,0.05358520058566605
+2026-06-03,CR-01,15,Normal,None,Feed Rate Variability,0.05080733725195043
+2026-06-04,CR-01,13,Normal,None,Vibration,0.04466727493418552
+2026-06-05,CR-01,4,Normal,None,Feed Rate Variability,0.013590335370744177
+2026-06-06,CR-01,5,Normal,None,Temperature,0.017965190601908095
+2026-06-07,CR-01,0,Normal,None,Feed Rate Variability,-0.005648872851800363
+2026-06-08,CR-01,0,Normal,None,Vibration,-0.0008608332193119525
+2026-06-09,CR-01,6,Normal,None,Feed Rate Variability,0.021154113654476663
+2026-06-10,CR-01,5,Normal,None,Vibration,0.017744162836648085
+2026-06-11,CR-01,11,Normal,None,Motor Current,0.036839904584742005
+2026-06-12,CR-01,11,Normal,None,Motor Current,0.037119386172474664
+2026-06-13,CR-01,6,Normal,None,Motor Current,0.022444979297170806
+2026-06-14,CR-01,6,Normal,None,Temperature,0.02075630421121841
+2026-06-15,CR-01,29,Normal,None,Feed Rate Variability,0.09694538703077123
+2026-06-16,CR-01,0,Normal,None,Temperature,-0.0001240443900649286
+2026-06-17,CR-01,8,Normal,None,Feed Rate Variability,0.029155665105637562
+2026-06-18,CR-01,3,Normal,None,Vibration,0.0115581652980428
+2026-06-19,CR-01,3,Normal,None,Motor Current,0.01320982179164391
+2026-06-20,CR-01,9,Normal,None,Feed Rate Variability,0.032659482549639705
+2026-06-21,CR-01,22,Normal,None,Feed Rate Variability,0.07597058826773813
+2026-06-22,CR-01,5,Normal,None,Vibration,0.01704104041298646
+2026-06-23,CR-01,8,Normal,None,Motor Current,0.029163851764134392
+2026-06-24,CR-01,31,Normal,None,Vibration,0.10563632035677638
+2026-06-25,CR-01,57,Watch,Vibration 23% above 14-day baseline,Vibration,0.23554222386268697
+2026-06-26,CR-01,70,Watch,Vibration 30% above 14-day baseline,Vibration,0.3016045302437823
+2026-06-27,CR-01,76,Act,Vibration 44% above 14-day baseline,Vibration,0.4405756490643081
+2026-06-28,CR-01,83,Act,Vibration 60% above 14-day baseline,Vibration,0.6086231822754583
+2026-06-29,CR-01,89,Act,Vibration 74% above 14-day baseline,Vibration,0.747507316045115
+2026-06-30,CR-01,98,Act,Vibration 96% above 14-day baseline,Vibration,0.9676294628003419
+2026-07-01,CR-01,100,Act,Vibration 121% above 14-day baseline,Vibration,1.214743211055164
+2026-07-02,CR-01,100,Act,Vibration 145% above 14-day baseline,Vibration,1.4500135978238506
+2026-07-03,CR-01,100,Act,Vibration 176% above 14-day baseline,Vibration,1.7683827759190243
+2026-07-04,CR-01,100,Act,Vibration 209% above 14-day baseline,Vibration,2.0940301165877067
+2026-04-05,KD-01,9,Normal,None,Temperature,0.03180905016912909
+2026-04-06,KD-01,13,Normal,None,Feed Rate Variability,0.044803584319759414
+2026-04-07,KD-01,19,Normal,None,Vibration,0.06496881759625268
+2026-04-08,KD-01,7,Normal,None,Vibration,0.024931084749746216
+2026-04-09,KD-01,8,Normal,None,Feed Rate Variability,0.028276233215271365
+2026-04-10,KD-01,15,Normal,None,Feed Rate Variability,0.052700222788884296
+2026-04-11,KD-01,43,Normal,None,Vibration,0.1657406566967098
+2026-04-12,KD-01,3,Normal,None,Feed Rate Variability,0.013052641583757586
+2026-04-13,KD-01,1,Normal,None,Temperature,0.004807543676723515
+2026-04-14,KD-01,0,Normal,None,Temperature,0.001868354378854582
+2026-04-15,KD-01,5,Normal,None,Feed Rate Variability,0.018293209165543337
+2026-04-16,KD-01,0,Normal,None,Temperature,0.002247986795803403
+2026-04-17,KD-01,6,Normal,None,Feed Rate Variability,0.020645128586783034
+2026-04-18,KD-01,1,Normal,None,Motor Current,0.004126129160001831
+2026-04-19,KD-01,7,Normal,None,Feed Rate Variability,0.023629279257154426
+2026-04-20,KD-01,0,Normal,None,Motor Current,-0.001370240407287146
+2026-04-21,KD-01,1,Normal,None,Motor Current,0.00663057501910458
+2026-04-22,KD-01,0,Normal,None,Motor Current,-0.005882425832535429
+2026-04-23,KD-01,11,Normal,None,Feed Rate Variability,0.03751795980679385
+2026-04-24,KD-01,2,Normal,None,Vibration,0.007299466328876305
+2026-04-25,KD-01,32,Normal,None,Vibration,0.11025645101213159
+2026-04-26,KD-01,11,Normal,None,Vibration,0.03850003583437342
+2026-04-27,KD-01,19,Normal,None,Feed Rate Variability,0.06370136045471732
+2026-04-28,KD-01,6,Normal,None,Temperature,0.021775762911799456
+2026-04-29,KD-01,18,Normal,None,Vibration,0.06285458541569974
+2026-04-30,KD-01,2,Normal,None,Temperature,0.009795121835802612
+2026-05-01,KD-01,10,Normal,None,Feed Rate Variability,0.03603693450628228
+2026-05-02,KD-01,2,Normal,None,Vibration,0.007566221698828438
+2026-05-03,KD-01,0,Normal,None,Motor Current,-0.0036019862554606905
+2026-05-04,KD-01,0,Normal,None,Temperature,-0.0011289896714528093
+2026-05-05,KD-01,0,Normal,None,Motor Current,0.0019150705828591648
+2026-05-06,KD-01,2,Normal,None,Motor Current,0.009617796011158313
+2026-05-07,KD-01,0,Normal,None,Vibration,0.0029403671882432913
+2026-05-08,KD-01,0,Normal,None,Motor Current,-0.0009287687135985873
+2026-05-09,KD-01,5,Normal,None,Feed Rate Variability,0.017117654762690414
+2026-05-10,KD-01,0,Normal,None,Feed Rate Variability,-0.0077181041619351215
+2026-05-11,KD-01,0,Normal,None,Feed Rate Variability,-0.0014146121169242875
+2026-05-12,KD-01,19,Normal,None,Feed Rate Variability,0.0652786815426884
+2026-05-13,KD-01,16,Normal,None,Vibration,0.05533174644488928
+2026-05-14,KD-01,10,Normal,None,Feed Rate Variability,0.034472914490505206
+2026-05-15,KD-01,11,Normal,None,Feed Rate Variability,0.03937155930662271
+2026-05-16,KD-01,5,Normal,None,Temperature,0.016790528313177948
+2026-05-17,KD-01,16,Normal,None,Feed Rate Variability,0.05398830907828121
+2026-05-18,KD-01,13,Normal,None,Vibration,0.04568276316039715
+2026-05-19,KD-01,5,Normal,None,Vibration,0.01936407352363398
+2026-05-20,KD-01,6,Normal,None,Vibration,0.021245330476050234
+2026-05-21,KD-01,6,Normal,None,Temperature,0.020862493190950654
+2026-05-22,KD-01,6,Normal,None,Vibration,0.02219343404911742
+2026-05-23,KD-01,13,Normal,None,Feed Rate Variability,0.04501664578146987
+2026-05-24,KD-01,7,Normal,None,Feed Rate Variability,0.025867503638746396
+2026-05-25,KD-01,0,Normal,None,Motor Current,0.0017231802350006049
+2026-05-26,KD-01,2,Normal,None,Temperature,0.008984912662528688
+2026-05-27,KD-01,2,Normal,None,Feed Rate Variability,0.007117562566788535
+2026-05-28,KD-01,0,Normal,None,Motor Current,-8.866215805176716e-05
+2026-05-29,KD-01,12,Normal,None,Feed Rate Variability,0.04213278873410994
+2026-05-30,KD-01,7,Normal,None,Feed Rate Variability,0.024372336704780152
+2026-05-31,KD-01,24,Normal,None,Vibration,0.08069607255009671
+2026-06-01,KD-01,10,Normal,None,Feed Rate Variability,0.03432518681108938
+2026-06-02,KD-01,4,Normal,None,Temperature,0.015871204073227216
+2026-06-03,KD-01,6,Normal,None,Feed Rate Variability,0.02261903875865127
+2026-06-04,KD-01,0,Normal,None,Motor Current,0.0012272444303330096
+2026-06-05,KD-01,8,Normal,None,Vibration,0.02793913389624782
+2026-06-06,KD-01,10,Normal,None,Vibration,0.03452437342369263
+2026-06-07,KD-01,13,Normal,None,Vibration,0.04575911226111319
+2026-06-08,KD-01,14,Normal,None,Vibration,0.04759901614196808
+2026-06-09,KD-01,0,Normal,None,Temperature,-0.0018994296284306196
+2026-06-10,KD-01,1,Normal,None,Feed Rate Variability,0.004276352677177597
+2026-06-11,KD-01,5,Normal,None,Feed Rate Variability,0.018895663370612603
+2026-06-12,KD-01,15,Normal,None,Feed Rate Variability,0.05259289444117131
+2026-06-13,KD-01,21,Normal,None,Vibration,0.0706120301547681
+2026-06-14,KD-01,8,Normal,None,Vibration,0.02918959817185981
+2026-06-15,KD-01,11,Normal,None,Vibration,0.03754978334481707
+2026-06-16,KD-01,1,Normal,None,Motor Current,0.005217547363957123
+2026-06-17,KD-01,0,Normal,None,Temperature,0.001793774455435652
+2026-06-18,KD-01,2,Normal,None,Temperature,0.008331264168577447
+2026-06-19,KD-01,6,Normal,None,Feed Rate Variability,0.02040772522240432
+2026-06-20,KD-01,1,Normal,None,Temperature,0.006568137291568837
+2026-06-21,KD-01,7,Normal,None,Motor Current,0.026264607692413188
+2026-06-22,KD-01,16,Normal,None,Motor Current,0.0563437474841034
+2026-06-23,KD-01,27,Normal,None,Temperature,0.09136127812986218
+2026-06-24,KD-01,29,Normal,None,Temperature,0.09835493262861121
+2026-06-25,KD-01,35,Normal,None,Motor Current,0.12861509223670015
+2026-06-26,KD-01,40,Normal,None,Motor Current,0.154527057637716
+2026-06-27,KD-01,52,Watch,Motor Current 21% above 14-day baseline,Motor Current,0.21085576516239019
+2026-06-28,KD-01,61,Watch,Motor Current 25% above 14-day baseline,Motor Current,0.2558924401801207
+2026-06-29,KD-01,69,Watch,Motor Current 29% above 14-day baseline,Motor Current,0.2960626879019406
+2026-06-30,KD-01,72,Watch,Motor Current 36% above 14-day baseline,Motor Current,0.36405833260156906
+2026-07-01,KD-01,74,Watch,Motor Current 41% above 14-day baseline,Motor Current,0.41623431799537475
+2026-07-02,KD-01,78,Act,Motor Current 50% above 14-day baseline,Motor Current,0.5018461854552952
+2026-07-03,KD-01,82,Act,Motor Current 59% above 14-day baseline,Motor Current,0.5922457095736662
+2026-07-04,KD-01,86,Act,Motor Current 68% above 14-day baseline,Motor Current,0.6888234912982864
+2026-04-05,PK-01,30,Normal,None,Vibration,0.10139371690262168
+2026-04-06,PK-01,8,Normal,None,Feed Rate Variability,0.02688555455096972
+2026-04-07,PK-01,6,Normal,None,Feed Rate Variability,0.020645789017047354
+2026-04-08,PK-01,5,Normal,None,Vibration,0.019504922172353646
+2026-04-09,PK-01,0,Normal,None,Motor Current,0.001292651421164848
+2026-04-10,PK-01,6,Normal,None,Feed Rate Variability,0.02053497096777274
+2026-04-11,PK-01,1,Normal,None,Temperature,0.005235300801991312
+2026-04-12,PK-01,8,Normal,None,Feed Rate Variability,0.029747133714018298
+2026-04-13,PK-01,0,Normal,None,Motor Current,-0.007470467856108499
+2026-04-14,PK-01,34,Normal,None,Vibration,0.12455273955573061
+2026-04-15,PK-01,14,Normal,None,Feed Rate Variability,0.047374553284386715
+2026-04-16,PK-01,5,Normal,None,Feed Rate Variability,0.019129600161317255
+2026-04-17,PK-01,6,Normal,None,Temperature,0.021906999294701558
+2026-04-18,PK-01,8,Normal,None,Feed Rate Variability,0.028457368214712776
+2026-04-19,PK-01,3,Normal,None,Motor Current,0.011816054626172981
+2026-04-20,PK-01,11,Normal,None,Vibration,0.038888102640893915
+2026-04-21,PK-01,39,Normal,None,Vibration,0.14574408412770443
+2026-04-22,PK-01,1,Normal,None,Motor Current,0.006531645970285711
+2026-04-23,PK-01,11,Normal,None,Feed Rate Variability,0.03817792471132193
+2026-04-24,PK-01,3,Normal,None,Feed Rate Variability,0.012175962711746235
+2026-04-25,PK-01,8,Normal,None,Feed Rate Variability,0.02984839524585477
+2026-04-26,PK-01,0,Normal,None,Motor Current,0.0008033695606001833
+2026-04-27,PK-01,0,Normal,None,Motor Current,0.0006017460246077295
+2026-04-28,PK-01,22,Normal,None,Vibration,0.07649024820834245
+2026-04-29,PK-01,2,Normal,None,Feed Rate Variability,0.008261328841797522
+2026-04-30,PK-01,28,Normal,None,Feed Rate Variability,0.09382806975534175
+2026-05-01,PK-01,33,Normal,None,Feed Rate Variability,0.11912909434877042
+2026-05-02,PK-01,18,Normal,None,Feed Rate Variability,0.062197835062173044
+2026-05-03,PK-01,30,Normal,None,Feed Rate Variability,0.10025727143468975
+2026-05-04,PK-01,38,Normal,None,Feed Rate Variability,0.14120509624598482
+2026-05-05,PK-01,29,Normal,None,Feed Rate Variability,0.09989477717616857
+2026-05-06,PK-01,28,Normal,None,Feed Rate Variability,0.09495457748996132
+2026-05-07,PK-01,48,Normal,None,Feed Rate Variability,0.19215368211692438
+2026-05-08,PK-01,46,Normal,None,Feed Rate Variability,0.18315971059584246
+2026-05-09,PK-01,56,Watch,Feed Rate Variability 23% above 14-day baseline,Feed Rate Variability,0.23428670383754796
+2026-05-10,PK-01,52,Watch,Feed Rate Variability 21% above 14-day baseline,Feed Rate Variability,0.21387782652003826
+2026-05-11,PK-01,68,Watch,Feed Rate Variability 29% above 14-day baseline,Feed Rate Variability,0.2943773767744007
+2026-05-12,PK-01,47,Normal,None,Feed Rate Variability,0.18917529603398403
+2026-05-13,PK-01,71,Watch,Feed Rate Variability 33% above 14-day baseline,Feed Rate Variability,0.3392054118482306
+2026-05-14,PK-01,66,Watch,Feed Rate Variability 28% above 14-day baseline,Feed Rate Variability,0.2825281533826106
+2026-05-15,PK-01,76,Act,Feed Rate Variability 45% above 14-day baseline,Feed Rate Variability,0.4515402600457457
+2026-05-16,PK-01,72,Watch,Feed Rate Variability 36% above 14-day baseline,Feed Rate Variability,0.36192781285076003
+2026-05-17,PK-01,73,Watch,Feed Rate Variability 38% above 14-day baseline,Feed Rate Variability,0.3810709829254459
+2026-05-18,PK-01,75,Act,Feed Rate Variability 42% above 14-day baseline,Feed Rate Variability,0.4294373908593551
+2026-05-19,PK-01,75,Act,Feed Rate Variability 43% above 14-day baseline,Feed Rate Variability,0.4358793345030889
+2026-05-20,PK-01,79,Act,Feed Rate Variability 51% above 14-day baseline,Feed Rate Variability,0.5120917280374498
+2026-05-21,PK-01,80,Act,Feed Rate Variability 54% above 14-day baseline,Feed Rate Variability,0.548209922177169
+2026-05-22,PK-01,79,Act,Feed Rate Variability 52% above 14-day baseline,Feed Rate Variability,0.524344526747628
+2026-05-23,PK-01,84,Act,Feed Rate Variability 64% above 14-day baseline,Feed Rate Variability,0.6470791364243428
+2026-05-24,PK-01,86,Act,Feed Rate Variability 67% above 14-day baseline,Feed Rate Variability,0.6741940214968306
+2026-05-25,PK-01,85,Act,Feed Rate Variability 65% above 14-day baseline,Feed Rate Variability,0.6512115355077952
+2026-05-26,PK-01,85,Act,Feed Rate Variability 67% above 14-day baseline,Feed Rate Variability,0.6717484558585594
+2026-05-27,PK-01,90,Act,Feed Rate Variability 78% above 14-day baseline,Feed Rate Variability,0.7849055022170192
+2026-05-28,PK-01,87,Act,Feed Rate Variability 71% above 14-day baseline,Feed Rate Variability,0.7142457026374652
+2026-05-29,PK-01,96,Act,Feed Rate Variability 91% above 14-day baseline,Feed Rate Variability,0.9142802015229229
+2026-05-30,PK-01,97,Act,Feed Rate Variability 93% above 14-day baseline,Feed Rate Variability,0.932576559672684
+2026-05-31,PK-01,97,Act,Feed Rate Variability 95% above 14-day baseline,Feed Rate Variability,0.9515193262329147
+2026-06-01,PK-01,100,Act,Feed Rate Variability 100% above 14-day baseline,Feed Rate Variability,1.008693500442019
+2026-06-02,PK-01,100,Act,Feed Rate Variability 108% above 14-day baseline,Feed Rate Variability,1.084797134143673
+2026-06-03,PK-01,100,Act,Feed Rate Variability 114% above 14-day baseline,Feed Rate Variability,1.1477048105074747
+2026-06-04,PK-01,100,Act,Feed Rate Variability 111% above 14-day baseline,Feed Rate Variability,1.1194707161962416
+2026-06-05,PK-01,100,Act,Feed Rate Variability 118% above 14-day baseline,Feed Rate Variability,1.1808496735191398
+2026-06-06,PK-01,100,Act,Feed Rate Variability 128% above 14-day baseline,Feed Rate Variability,1.2827637372262557
+2026-06-07,PK-01,100,Act,Feed Rate Variability 126% above 14-day baseline,Feed Rate Variability,1.2695298343651618
+2026-06-08,PK-01,100,Act,Feed Rate Variability 132% above 14-day baseline,Feed Rate Variability,1.320879300271062
+2026-06-09,PK-01,100,Act,Feed Rate Variability 129% above 14-day baseline,Feed Rate Variability,1.290490553387939
+2026-06-10,PK-01,100,Act,Feed Rate Variability 143% above 14-day baseline,Feed Rate Variability,1.434558145955179
+2026-06-11,PK-01,100,Act,Feed Rate Variability 144% above 14-day baseline,Feed Rate Variability,1.440563959714544
+2026-06-12,PK-01,100,Act,Feed Rate Variability 149% above 14-day baseline,Feed Rate Variability,1.4996973338731068
+2026-06-13,PK-01,100,Act,Feed Rate Variability 150% above 14-day baseline,Feed Rate Variability,1.5043409871923912
+2026-06-14,PK-01,100,Act,Feed Rate Variability 154% above 14-day baseline,Feed Rate Variability,1.544758749049766
+2026-06-15,PK-01,100,Act,Feed Rate Variability 158% above 14-day baseline,Feed Rate Variability,1.5833827861251968
+2026-06-16,PK-01,100,Act,Feed Rate Variability 167% above 14-day baseline,Feed Rate Variability,1.6767252948090272
+2026-06-17,PK-01,100,Act,Feed Rate Variability 167% above 14-day baseline,Feed Rate Variability,1.6762841063110905
+2026-06-18,PK-01,100,Act,Feed Rate Variability 169% above 14-day baseline,Feed Rate Variability,1.692725712975878
+2026-06-19,PK-01,100,Act,Feed Rate Variability 170% above 14-day baseline,Feed Rate Variability,1.70386418692852
+2026-06-20,PK-01,100,Act,Feed Rate Variability 175% above 14-day baseline,Feed Rate Variability,1.7580075784196314
+2026-06-21,PK-01,100,Act,Feed Rate Variability 178% above 14-day baseline,Feed Rate Variability,1.7870657511750594
+2026-06-22,PK-01,100,Act,Feed Rate Variability 182% above 14-day baseline,Feed Rate Variability,1.823519026479037
+2026-06-23,PK-01,100,Act,Feed Rate Variability 181% above 14-day baseline,Feed Rate Variability,1.8180571478065255
+2026-06-24,PK-01,100,Act,Feed Rate Variability 185% above 14-day baseline,Feed Rate Variability,1.8503514935625145
+2026-06-25,PK-01,100,Act,Feed Rate Variability 192% above 14-day baseline,Feed Rate Variability,1.922955782065901
+2026-06-26,PK-01,100,Act,Feed Rate Variability 194% above 14-day baseline,Feed Rate Variability,1.941248882774353
+2026-06-27,PK-01,100,Act,Feed Rate Variability 189% above 14-day baseline,Feed Rate Variability,1.891826698224809
+2026-06-28,PK-01,100,Act,Feed Rate Variability 189% above 14-day baseline,Feed Rate Variability,1.892321056486485
+2026-06-29,PK-01,100,Act,Feed Rate Variability 193% above 14-day baseline,Feed Rate Variability,1.9353528519041487
+2026-06-30,PK-01,100,Act,Feed Rate Variability 188% above 14-day baseline,Feed Rate Variability,1.8875510635012127
+2026-07-01,PK-01,100,Act,Feed Rate Variability 192% above 14-day baseline,Feed Rate Variability,1.9236653549410043
+2026-07-02,PK-01,100,Act,Feed Rate Variability 190% above 14-day baseline,Feed Rate Variability,1.9088372852703335
+2026-07-03,PK-01,100,Act,Feed Rate Variability 192% above 14-day baseline,Feed Rate Variability,1.9294921458323873
+2026-07-04,PK-01,100,Act,Feed Rate Variability 194% above 14-day baseline,Feed Rate Variability,1.9458258353391031
+2026-04-05,RM-01,25,Normal,None,Vibration,0.08663079974418328
+2026-04-06,RM-01,20,Normal,None,Feed Rate Variability,0.06703105567118313
+2026-04-07,RM-01,7,Normal,None,Feed Rate Variability,0.02413635735526945
+2026-04-08,RM-01,2,Normal,None,Vibration,0.00717032827882447
+2026-04-09,RM-01,21,Normal,None,Feed Rate Variability,0.07030892262739546
+2026-04-10,RM-01,0,Normal,None,Feed Rate Variability,-0.0050042725084978165
+2026-04-11,RM-01,4,Normal,None,Temperature,0.01456806639110684
+2026-04-12,RM-01,19,Normal,None,Vibration,0.06483080612570066
+2026-04-13,RM-01,1,Normal,None,Feed Rate Variability,0.004425959479402303
+2026-04-14,RM-01,8,Normal,None,Vibration,0.028529548243963514
+2026-04-15,RM-01,9,Normal,None,Feed Rate Variability,0.03097114458107575
+2026-04-16,RM-01,2,Normal,None,Motor Current,0.008763720483900044
+2026-04-17,RM-01,9,Normal,None,Feed Rate Variability,0.031040303764162235
+2026-04-18,RM-01,10,Normal,None,Vibration,0.03434650626785756
+2026-04-19,RM-01,0,Normal,None,Temperature,0.0009454224098256548
+2026-04-20,RM-01,1,Normal,None,Motor Current,0.0058037566821250285
+2026-04-21,RM-01,22,Normal,None,Feed Rate Variability,0.07470043352585412
+2026-04-22,RM-01,3,Normal,None,Motor Current,0.010190480657699738
+2026-04-23,RM-01,8,Normal,None,Vibration,0.028205909919457334
+2026-04-24,RM-01,0,Normal,None,Temperature,-0.0051425684655218365
+2026-04-25,RM-01,9,Normal,None,Feed Rate Variability,0.031092894249072255
+2026-04-26,RM-01,10,Normal,None,Feed Rate Variability,0.0347178136386397
+2026-04-27,RM-01,28,Normal,None,Feed Rate Variability,0.09536031822177486
+2026-04-28,RM-01,8,Normal,None,Feed Rate Variability,0.02933860281931802
+2026-04-29,RM-01,5,Normal,None,Temperature,0.01959059849283873
+2026-04-30,RM-01,17,Normal,None,Vibration,0.05971826192650598
+2026-05-01,RM-01,8,Normal,None,Vibration,0.028996243152865187
+2026-05-02,RM-01,3,Normal,None,Motor Current,0.010351125204608692
+2026-05-03,RM-01,1,Normal,None,Temperature,0.005536127499297834
+2026-05-04,RM-01,5,Normal,None,Feed Rate Variability,0.018714642213991738
+2026-05-05,RM-01,5,Normal,None,Feed Rate Variability,0.019252825935314882
+2026-05-06,RM-01,1,Normal,None,Feed Rate Variability,0.005442703025242378
+2026-05-07,RM-01,3,Normal,None,Temperature,0.012582857542501043
+2026-05-08,RM-01,28,Normal,None,Feed Rate Variability,0.09469539111219642
+2026-05-09,RM-01,1,Normal,None,Vibration,0.0034114422324732344
+2026-05-10,RM-01,2,Normal,None,Motor Current,0.007150757201376744
+2026-05-11,RM-01,14,Normal,None,Feed Rate Variability,0.047256160260955644
+2026-05-12,RM-01,16,Normal,None,Vibration,0.05508460141871381
+2026-05-13,RM-01,36,Normal,None,Vibration,0.13080300807954845
+2026-05-14,RM-01,15,Normal,None,Feed Rate Variability,0.05042434686567717
+2026-05-15,RM-01,19,Normal,None,Vibration,0.06659848501986315
+2026-05-16,RM-01,4,Normal,None,Vibration,0.01438724532795641
+2026-05-17,RM-01,7,Normal,None,Feed Rate Variability,0.02581381089177631
+2026-05-18,RM-01,8,Normal,None,Vibration,0.027268983717186182
+2026-05-19,RM-01,3,Normal,None,Vibration,0.011117134966117334
+2026-05-20,RM-01,17,Normal,None,Feed Rate Variability,0.05792765775095136
+2026-05-21,RM-01,1,Normal,None,Temperature,0.0058958380288958775
+2026-05-22,RM-01,24,Normal,None,Vibration,0.08166430116452993
+2026-05-23,RM-01,13,Normal,None,Feed Rate Variability,0.046168483925587075
+2026-05-24,RM-01,1,Normal,None,Temperature,0.004667484433483946
+2026-05-25,RM-01,0,Normal,None,Motor Current,-0.009058559589938908
+2026-05-26,RM-01,18,Normal,None,Feed Rate Variability,0.06160369447272209
+2026-05-27,RM-01,1,Normal,None,Temperature,0.004709484272653982
+2026-05-28,RM-01,19,Normal,None,Feed Rate Variability,0.06512921170572764
+2026-05-29,RM-01,16,Normal,None,Feed Rate Variability,0.055881834981179955
+2026-05-30,RM-01,15,Normal,None,Vibration,0.0513329710278233
+2026-05-31,RM-01,10,Normal,None,Feed Rate Variability,0.03424405392544872
+2026-06-01,RM-01,7,Normal,None,Feed Rate Variability,0.02645585240531476
+2026-06-02,RM-01,8,Normal,None,Feed Rate Variability,0.029537747897839868
+2026-06-03,RM-01,8,Normal,None,Vibration,0.027518753611988588
+2026-06-04,RM-01,18,Normal,None,Vibration,0.06258245929452247
+2026-06-05,RM-01,27,Normal,None,Vibration,0.09024644761409756
+2026-06-06,RM-01,22,Normal,None,Feed Rate Variability,0.07421259261840173
+2026-06-07,RM-01,10,Normal,None,Feed Rate Variability,0.03552449442862508
+2026-06-08,RM-01,27,Normal,None,Feed Rate Variability,0.0929792389266326
+2026-06-09,RM-01,1,Normal,None,Temperature,0.003837099317630753
+2026-06-10,RM-01,0,Normal,None,Temperature,-0.01511957767571513
+2026-06-11,RM-01,0,Normal,None,Motor Current,0.0022061943783905327
+2026-06-12,RM-01,27,Normal,None,Vibration,0.09003593105915342
+2026-06-13,RM-01,12,Normal,None,Vibration,0.04190402645291789
+2026-06-14,RM-01,0,Normal,None,Motor Current,0.0028946159844516228
+2026-06-15,RM-01,13,Normal,None,Feed Rate Variability,0.04637429273489794
+2026-06-16,RM-01,20,Normal,None,Vibration,0.06719934271469123
+2026-06-17,RM-01,7,Normal,None,Motor Current,0.023622722864890405
+2026-06-18,RM-01,7,Normal,None,Feed Rate Variability,0.02629750582207875
+2026-06-19,RM-01,1,Normal,None,Temperature,0.0033540125568592765
+2026-06-20,RM-01,26,Normal,None,Feed Rate Variability,0.08709041840399143
+2026-06-21,RM-01,56,Watch,Vibration 23% above 14-day baseline,Vibration,0.23112236720409976
+2026-06-22,RM-01,73,Watch,Vibration 37% above 14-day baseline,Vibration,0.37342873046109903
+2026-06-23,RM-01,79,Act,Vibration 52% above 14-day baseline,Vibration,0.5209418331595255
+2026-06-24,RM-01,88,Act,Vibration 73% above 14-day baseline,Vibration,0.7344261866272513
+2026-06-25,RM-01,100,Act,Vibration 103% above 14-day baseline,Vibration,1.0378336374447004
+2026-06-26,RM-01,100,Act,Vibration 133% above 14-day baseline,Vibration,1.336063582072014
+2026-06-27,RM-01,100,Act,Vibration 173% above 14-day baseline,Vibration,1.7329993159450747
+2026-06-28,RM-01,100,Act,Vibration 203% above 14-day baseline,Vibration,2.036037634098357
+2026-06-29,RM-01,100,Act,Vibration 262% above 14-day baseline,Vibration,2.6277210331796623
+2026-06-30,RM-01,100,Act,Vibration 318% above 14-day baseline,Vibration,3.187542570149568
+2026-07-01,RM-01,100,Act,Vibration 393% above 14-day baseline,Vibration,3.930816262971322
+2026-07-02,RM-01,100,Act,Vibration 474% above 14-day baseline,Vibration,4.745324795981358
+2026-07-03,RM-01,100,Act,Vibration 575% above 14-day baseline,Vibration,5.75065561656798
+2026-07-04,RM-01,100,Act,Vibration 679% above 14-day baseline,Vibration,6.796108636670858

@@ -1,0 +1,6 @@
+date,asset_id,tier,days_to_failure,part_name,lead_time_days,in_stock,stockout_risk
+2026-07-04,CM-01,Act,1,Grinding Roller,30,Y,False
+2026-07-04,CR-01,Act,1,Crusher Hammer/Liner Set,60,N,True
+2026-07-04,KD-01,Act,3,Pinion Gear Assembly,120,N,True
+2026-07-04,PK-01,Act,1,Bag Weight Load Cell,14,Y,False
+2026-07-04,RM-01,Act,1,Main Trunnion Bearing Insert,45,N,True
