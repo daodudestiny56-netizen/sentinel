@@ -186,12 +186,13 @@ def main() -> None:
             'Feed Rate Variability': 'feed_rate_variability_pct'
         }
         
-        if latest_asset_risk['driving_factor'] != 'None':
+        driving_factor = str(latest_asset_risk['driving_factor']) if pd.notna(latest_asset_risk['driving_factor']) else 'None'
+        if driving_factor != 'None' and driving_factor != 'nan':
             # Extract the feature name by splitting at the first digit (e.g. "Vibration 32%..." -> "Vibration")
-            feature_str = latest_asset_risk['driving_factor'].split(' ')[0]
-            if "Feed Rate Variability" in latest_asset_risk['driving_factor']:
+            feature_str = driving_factor.split(' ')[0]
+            if "Feed Rate Variability" in driving_factor:
                 feature_name = "Feed Rate Variability"
-            elif "Motor Current" in latest_asset_risk['driving_factor']:
+            elif "Motor Current" in driving_factor:
                 feature_name = "Motor Current"
             else:
                 feature_name = feature_str
